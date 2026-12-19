@@ -64,8 +64,11 @@ Calculated columns: **Availability Ratio** (available bikes divided by dock capa
 
 | Page | What it shows |
 |---|---|
+|<img width="1327" height="742" alt="Network Overview" src="https://github.com/user-attachments/assets/78d95165-cb07-4d1f-ac31-3b7572606092" />|
 | Network Overview | Station, bike and capacity totals, stations per city, capacity by city, demand levels, highest and lowest availability cities |
+|<img width="1330" height="742" alt="Demand and Availability" src="https://github.com/user-attachments/assets/c46d958c-1001-4323-b2f1-738ac6a835d9" />|
 | Demand Hotspots | High and low demand stations, map of stations by demand level, city table with closed stations and availability |
+|<img width="1332" height="742" alt="Trend   Features" src="https://github.com/user-attachments/assets/c361e8be-5474-42fd-b1a0-e3eaba3fc073" />|
 | Trends and Features | Availability by year, availability by card payment and bonus reward, bikes versus dock capacity by city |
 
 All pages have navigation buttons and filters for city, station status, quarter, year and demand level.
